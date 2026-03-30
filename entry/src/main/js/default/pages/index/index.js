@@ -36,7 +36,7 @@ export default {
             ctx.drawImage(this.pipeNorth, this.pipe[i].x, this.pipe[i].y);
             ctx.drawImage(this.pipeSouth, this.pipe[i].x, this.pipe[i].y + this.constant);
             this.pipe[i].x--;
-            if (this.pipe[i].x == 125) {
+            if (this.pipe[i].x === 125) {
                 this.pipe.push({
                     x: this.cvsWidth,
                     y: Math.floor(Math.random() * this.pipeNorthHeight) - this.pipeNorthHeight,
@@ -65,7 +65,7 @@ export default {
                 });
                 clearInterval(this.interval);
             }
-            if (this.pipe[i].x == 5) {
+            if (this.pipe[i].x === 5) {
                 this.score++;
             }
         }
